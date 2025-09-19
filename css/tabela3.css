@@ -1,0 +1,71 @@
+* {
+    margin: 100;
+    padding: 50px;
+    box-sizing: border-box;
+}
+
+table {
+    border-collapse: collapse;
+    width: 1200px;
+}
+
+.th,
+td {
+    padding: 20px;
+    word-break: break-word;
+    white-space: normal;
+}
+
+.td-planos {
+    background-color: rgb(217, 212, 217);
+    color: black;
+    font-weight: bold;
+}
+
+.td-empresa {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+.td-avanco {
+    background-color: brown;
+    color: white;
+    font-weight: bold;
+}
+
+.td-start {
+    background-color: chartreuse;
+    color: cornsilk;
+    font-weight: bold;
+}
+
+.td-avancar {
+    background-color: rgb(207, 204, 204);
+
+}
+
+.b1 {
+    background-color: whitesmoke;
+    color: black;
+    padding: 10px;
+    border: 1px rgb(72, 71, 71) solid;
+    font-weight: bold;
+}
+
+
+.b2 {
+    background-color: darkred;
+    color: white;
+    padding: 10px;
+    border: 1px rgb(75, 73, 73) solid;
+    font-weight: bold;
+}
+
+.b3 {
+    background-color: whitesmoke;
+    color: black;
+    padding: 10px;
+    border: 1px rgb(78, 77, 77) solid;
+    font-weight: bold;
+}

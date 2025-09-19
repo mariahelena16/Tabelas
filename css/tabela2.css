@@ -1,0 +1,21 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table {
+    border-collapse: collapse;
+}
+.th, td{
+    padding: 10px;
+    border: 1px black solid;
+}
+tr:nth-child(even) {
+    background-color: #f57fc5;
+    color: rgb(230, 4, 4);
+}
+tr:nth-child(odd) {
+    background-color: #e472cf;
+    color: rgb(230, 4, 4);
+}
